@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Shop</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <nav>
+                <a href="index.html"><img src="./assets/logo.png" alt="PersonaMart Logo"></a>
+
+                <section class="search">
+                    <input type="text" placeholder="Search Personalities...">
+                    <button>Search</button>
+                </section>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Personalities</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="checkout.html">Checkout 🛒 <span id="cart-count">0</span></a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="shop">
+            <h1>Browse Personalities</h1>
+            <div class="product-grid"> 
+                <div class="product-card"><a href="product.html?name=Confidence">
+                    <img src="./assets/confident.jpeg" alt="Spitfire">
+                    <h2>Confidence</h2>
+                    <p>Bold and decisive, ready to take on challenges.</p></a>
+                    <button onclick="addToCart('Confidence')">Add to Heart</button> 
+                </div>
+
+                <div class="product-card"><a href="product.html?name=Curiosity">
+                    <img src="./assets/curious.jpeg" alt="Daring Do">
+                    <h2>Curiosity</h2>
+                    <p>Always asking questions and exploring new ideas.</p></a>
+                    <button onclick="addToCart('Curiosity')">Add to Heart</button> 
+                </div>
+
+                <div class="product-card"><a href="product.html?name=Wisdom">
+                    <img src="./assets/wise.jpeg" alt="Princess Celestia">
+                    <h2>Wisdom</h2>
+                    <p>Thinks carefully, learns from experience, guides others.</p></a>
+                    <button onclick="addToCart('Wisdom')">Add to Heart</button> 
+                </div>
+
+                <div class="product-card"><a href="product.html?name=Generosity">
+                    <img src="./assets/generous.jpeg" alt="Rarity">
+                    <h2>Generosity</h2>
+                    <p>Shares freely and helps others without expecting rewards.</p></a>
+                    <button onclick="addToCart('Generosity')">Add to Heart</button> 
+                </div>
+
+                <div class="product-card"><a href="product.html?name=Honesty">
+                    <img src="./assets/honesty.jpeg" alt="Applejack">
+                    <h2>Honesty</h2>
+                    <p>Truthful and trustworthy, always keeps promises.</p></a>
+                    <button onclick="addToCart('Honesty')">Add to Heart</button> 
+                </div>
+
+                <div class="product-card"><a href="product.html?name=Laughter">
+                    <img src="./assets/laughter.jpeg" alt="Pinkie Pie">
+                    <h2>Laughter</h2>
+                    <p>Brings joy and fun to every situation.</p></a>
+                    <button onclick="addToCart('Laughter')">Add to Heart</button> 
+                </div>
+
+                <div class="product-card"><a href="product.html?name=Kindness">
+                    <img src="./assets/kindness.jpeg" alt="Fluttershy">
+                    <h2>Kindness</h2>
+                    <p>Gentle and caring, empathizes with everyone.</p></a>
+                    <button onclick="addToCart('Kindness')">Add to Heart</button> 
+                </div>
+
+                <div class="product-card"><a href="product.html?name=Loyalty">
+                    <img src="./assets/loyalty.jpeg" alt="Rainbow Dash">
+                    <h2>Loyalty</h2>
+                    <p>Reliable and devoted, always stands by friends.</p></a>
+                    <button onclick="addToCart('Loyalty')">Add to Heart</button> 
+                </div>
+
+                <div class="product-card"><a href="product.html?name=Magic">
+                    <img src="./assets/magic.jpeg" alt="Confident Cat">
+                    <h2>Magic</h2>
+                    <p>Enchanting and mysterious, not obtainable in real life.</p></a>
+                    <button onclick="addToCart('Magic')">Add to Heart</button> 
+                </div>
+
+                <div class="product-card"><a href="product.html?name=Optimism">
+                    <img src="./assets/optimism.jpeg" alt="Cheerilee">
+                    <h2>Optimism</h2>
+                    <p>Sees the bright side, inspires hope in others.</p></a>
+                    <button onclick="addToCart('Optimism')">Add to Heart</button> 
+                </div>
+
+                <div class="product-card"><a href="product.html?name=Playfulness">
+                    <img src="./assets/playfulness.jpeg" alt="Confident Cat">
+                    <h2>Playfulness</h2>
+                    <p>Mischievous, lively, and loves spontaneous fun.</p></a>
+                    <button onclick="addToCart('Playfulness')">Add to Heart</button> 
+                </div>
+
+                <div class="product-card"><a href="product.html?name=Determination">
+                    <img src="./assets/determination.jpeg" alt="Big Mac">
+                    <h2>Determination</h2>
+                    <p>Persistent and strong-willed, never gives up.</p></a>
+                    <button onclick="addToCart('Determination')">Add to Heart</button> 
+                </div>
+
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>© 2025 PersonaMart</p>
+            <div class="social-icons">
+                <a href="https://instagram.com" target="_blank">
+                <img src="./assets/instagram.jpeg" alt="Instagram">
+                </a>
+                <a href="https://facebook.com" target="_blank">
+                <img src="./assets/facebook.jpeg" alt="Facebook">
+                </a>
+                <a href="mailto:support@personamart.fake">
+                <img src="./assets/email.jpeg" alt="Email">
+                </a>
+            </div>
+        </footer>
+        <script src="script.js"></script>
+        <script src="productData.js"></script>
+    </body>
+</html>
